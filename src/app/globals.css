@@ -1,4 +1,3 @@
-/* Enhanced globals.css for a Stunning, Eye-Catching Portfolio */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
 
 :root {
@@ -292,6 +291,9 @@ section {
 }
 
 /* Skills */
+.skills-title{
+  text-align: center;
+}
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
