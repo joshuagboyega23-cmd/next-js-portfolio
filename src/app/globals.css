@@ -1,26 +1,150 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+html {
+  scroll-behavior: smooth;
+  background-color: #050816;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* NAVBAR */
+
+.navbar {
+  top: 0;
+  width: 100%;
+  /* background-color: #050816; */
+  padding: 10px 0;
+  z-index: 1000;
+  border-bottom: 1px solid #1f2937;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 20px;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #8b5cf6;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1rem;
+  color: white;
+}
+
+.nav-links li:hover {
+  color: #8b5cf6;
+}
+
+.hire-btn {
+  background-color: #8b5cf6;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hire-btn:hover {
+  background-color: #7c3aed;
+}
+
+/* Hero Section */
+.hero-container{
+  margin-top: 6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+  max-width: 1200px;
+  margin:0 auto;
+}
+
+.hero-text{
+  color: white;
+}
+
+.hero-text, h1{
+  color: white;
+}
+.hero-text, span{
+  color: #1f2937;
+}
+
+.hero-badge{
+  color: white;
+}
+
+.hero-badge, h2{
+  color: white;
+}
+
+.hero-badge, p{
+  color: white;
+}
+
+.hero-buttons{
+  gap: 1rem;
+}
+
+.primary-btn{
+  background-color: #1f2937;
+  color: white;
+  padding: 1rem;
+  border-radius: 20px;
+}
+.secondary-btn{
+  background-color: #050816;
+  color: white;
+  padding: 1rem;
+  border-radius: 20px;
+}
+
+.primary-btn:hover{
+  background-color: #050816;
+}
+
+.secondary-btn:hover{
+  background-color: #1f2937;
+}
+
+.hero-image{
+  display: flex; 
+  flex: 1;
+  justify-content: center;
+}
+
+.hero-image img{
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+}
+
+/* About section */
+.about-container{
+  text-align: center;
+}
+
+/* Skills section */
+.skills-title{
+  text-align: center;
+}
+
+.skills-grid{
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  color: white;
 }
